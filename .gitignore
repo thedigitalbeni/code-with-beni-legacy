@@ -1,0 +1,12 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Images (optional, but good to keep local if you have huge raw assets)
+# images/large_raw_assets/
